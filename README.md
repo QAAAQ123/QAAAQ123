@@ -64,7 +64,7 @@ SEC 공시의 변화(Δ) 분석 서비스를 목표로, 기업·공시·재무 �
 
 | Category | Stack |
 |---|---|
-| **Data Engineering** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) |
+| **Data Engineering** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI4IiByeT0iMyIvPjxwYXRoIGQ9Ik00IDd2NGMwIDEuNjYgMy41OCAzIDggM3M4LTEuMzQgOC0zVjdjMCAxLjY2LTMuNTggMy04IDNTNCA4LjY2IDQgN3oiLz48cGF0aCBkPSJNNCAxM3Y0YzAgMS42NiAzLjU4IDMgOCAzczgtMS4zNCA4LTN2LTRjMCAxLjY2LTMuNTggMy04IDNzLTgtMS4zNC04LTN6Ii8+PC9zdmc+&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) |
 | **Cloud** | ![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square) ![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=flat-square) ![Amazon DocumentDB](https://img.shields.io/badge/Amazon_DocumentDB-C925D1?style=flat-square) |
 | **Learning** | ![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Data Warehouse](https://img.shields.io/badge/Data_Warehouse-4B5563?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Data Modeling](https://img.shields.io/badge/Data_Modeling-7C3AED?style=flat-square) |
 | **Others** | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
@@ -75,8 +75,10 @@ SEC 공시의 변화(Δ) 분석 서비스를 목표로, 기업·공시·재무 �
 
 현재 아래 주제를 학습하고 있습니다.
 
-- **RDBMS 내부 동작 원리:** MVCC, 트랜잭션 격리 수준, B-Tree 인덱스, 실행 계획, WAL
-- **Claude Code 사용법:** `CLAUDE.md`, Skills, Hooks, Tools 등
+- **데이터 엔지니어링:** 『데이터 중심 애플리케이션 설계』, 『견고한 데이터 엔지니어링』
+  - **데이터 중심 애플리케이션 설계:** 데이터 모델과 질의 언어, 저장소 엔진(LSM-Tree·B-Tree, OLTP·OLAP), 부호화와 스키마 발전, 복제·파티셔닝, 트랜잭션과 격리 수준, 분산 시스템의 합의, 배치·스트림 처리
+  - **견고한 데이터 엔지니어링:** 데이터 엔지니어링 수명 주기(생성 → 저장 → 수집 → 변환 → 서빙), 수명 주기 전반의 드러나지 않는 요소(보안, 데이터 관리, DataOps, 데이터 아키텍처, 오케스트레이션), 좋은 데이터 아키텍처 원칙
+- **Claude Code 하네스 엔지니어링:** `CLAUDE.md`·Hooks·Skills·MCP로 에이전트의 컨텍스트, 도구 권한, 검증 루프를 설계
 
 <br>
 
