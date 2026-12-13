@@ -71,7 +71,7 @@ SEC 공시의 변화(Δ) 분석 서비스를 목표로, 기업·공시·재무 �
   - **데이터 시스템의 기초:** 데이터 모델과 질의 언어, 저장소 엔진(LSM-Tree·B-Tree), OLTP와 OLAP(데이터 웨어하우스·칼럼 지향 저장소), 부호화와 스키마 발전
   - **분산 데이터:** 복제(리더 기반·다중 리더·리더 없는 복제), 파티셔닝, 트랜잭션과 격리 수준, 분산 시스템의 일관성과 합의
   - **파생 데이터:** 배치 처리(맵리듀스·데이터플로 엔진), 스트림 처리(이벤트 스트림·CDC)
-- **[seoul-local-shops-pipeline](https://github.com/QAAAQ123/seoul-local-shops-pipeline)으로 배우는 데이터 엔지니어링:** 데이터 모델링(사업체 상태 변경 이력), AWS(S3 데이터 레이크·EC2), 열 지향 DW, Airflow·dbt 기반 ELT ([TRD](https://github.com/QAAAQ123/seoul-local-shops-pipeline/blob/main/docs/planning/5_TRD.md))
+- **[seoul-local-shops-pipeline](https://github.com/QAAAQ123/seoul-local-shops-pipeline):** 데이터 모델링(사업체 상태 변경 이력), AWS(S3 데이터 레이크·EC2), 열 지향 DW, Airflow·dbt 기반 ELT 등
 
 <br>
 
